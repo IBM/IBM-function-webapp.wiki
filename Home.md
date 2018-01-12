@@ -62,7 +62,7 @@ When the reader has completed this journey, they will understand how to:
 
 ### Blog Content
 
-# Links
+## Links
 
 * [title](link): description
 
