@@ -1,43 +1,37 @@
 ## Short Name
 
-Name of the journey
+Use IBM Cloud functions to create an OAuth app with Angular
 
 ## Short Description
 
-Short description of the journey
+This code pattern we demonstrate given a web app, how to utilize IBM Cloud functions with OAuth 2 to simplify the authentication and authorization.  
 
 ## Offering Type
 
-Cognitive | Cloud | Emerging Tech
+Cloud
 
 ## Introduction
 
-Two sentence introduction
+Each web app needs authentication and authorization. This seems really redundant yet for so many years there is no reusable solution. OAuth definitely leaped a big step forward by introducing 3rd party authentication and authorization. Still, authentication and authorization takes up a lot of deployment packaging and hosting resource considering user only logs in once for a relatively long time. IBM Cloud functions, the Serverless computing solution is the perfect solution. It only kicks up when user actually logs in and goes away when not needed.
 
 ## Author
 
-By Author A and Author B
+Niklas Heidloff
+Andy Shi
 
 ## Code
 
-* link to code repo
+[code](https://github.com/IBM/IBM-function-webapp) 
 
 ## Demo
 
-* link to demo video
 
 ## Video
 
-* link to youtube video
 
 ## Overview
 
-Two to three sentences about what the journey does and uses.
-
-When the reader has completed this journey, they will understand how to:
-
-* goal 1
-* goal 2
+In this code pattern, we have a web app written in Angular JS. The next thing we do is to set up the Google OAuth API so users can login to their google account via OAuth. Of course, in the web app, the code already exists to invoke the IBM Cloud functions. Still we need to define the actions via the IBM wsk cli. After we wire everything up, we can see how the Login process invokes the IBM Cloud functions action to fire the OAuth request to Google API and return the token to Angular web app. 
 
 ## Flow
 
@@ -52,7 +46,9 @@ When the reader has completed this journey, they will understand how to:
 
 ## Featured technologies
 
-* [title](link): description
+* Serverless computing: 
+* Angular JS:
+* OAuth:
 
 ## Blog
 
