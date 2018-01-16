@@ -35,20 +35,20 @@ In this code pattern, we have a web app written in Angular JS. The next thing we
 
 ## Flow
 
-![](link to architecture.png)
+![architecture](https://github.com/IBM/IBM-function-webapp/blob/master/screenshots/Untitled%20Diagram.png)
 
-1. Step 1
-2. Step 2
+1. User Login to Angular web app.
+2. The web app invokes IBM Cloud functions
+3. The IBM Cloud functions calls Google OAuth API
+4. Google OAuth API returns results to callback URL(the Angular web app)
 
 ## Included components
 
-* [title](link): description
+* IBM Cloud functions: Execute code on demand in a highly scalable, serverless environment.
 
 ## Featured technologies
 
-* Serverless computing: 
-* Angular JS:
-* OAuth:
+* Serverless: An event-action platform that allows you to execute code in response to an event.
 
 ## Blog
 
