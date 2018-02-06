@@ -53,12 +53,9 @@ In this code pattern, we have a web app written in Angular JS. The next thing we
 ## Blog
 
 ### Blog Title
-
+Building Serverless OAuth Applications with IBM Cloud Functions
 ### Blog Author
-
-### Blog Content
-
+Andy Shi
 ## Links
-
-* [title](link): description
+* [Building Serverless OAuth Applications with IBM Cloud Functions](https://developer.ibm.com/code/2018/02/05/building-serverless-oauth-applications-ibm-cloud-functions/)
 
