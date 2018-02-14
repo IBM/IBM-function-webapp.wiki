@@ -61,3 +61,6 @@ Andy Shi
 
 ## Links
 * [Presentation of this code pattern](https://www.slideshare.net/niklasheidloff/building-serverless-web-applications-with-openwhisk)
+* [Angular](https://angular.io/)
+* [IBM Cloud Functions](https://console.bluemix.net/openwhisk/)
+* [Google OAuth 2.0](https://developers.google.com/identity/protocols/OAuth2UserAgent)
